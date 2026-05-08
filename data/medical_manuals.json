@@ -1,0 +1,134 @@
+[
+  {
+    "id": "med-001",
+    "specialty": "Neurologia",
+    "title": "Cefaleia tipo tensional",
+    "text": "A cefaleia tensional (CID-10 G44.2) caracteriza-se por dor bilateral em aperto ou pressão, de intensidade leve a moderada, não agravada por atividade física rotineira. Náuseas significativas estão tipicamente ausentes, embora possa coexistir fotofobia OU fonofobia (não ambas). Episódios duram de 30 minutos a 7 dias. O manejo inicial inclui analgésicos simples como paracetamol 500-1000 mg VO ou AINEs (ibuprofeno 400 mg), associado à identificação de fatores precipitantes como estresse psicossocial e disfunção da musculatura pericraniana."
+  },
+  {
+    "id": "med-002",
+    "specialty": "Neurologia",
+    "title": "Migrânea com aura",
+    "text": "Migrânea com aura (CID-10 G43.1) apresenta-se como cefaleia pulsátil unilateral de intensidade moderada a severa, com duração de 4 a 72 horas, acompanhada de náuseas, vômitos, fotofobia e fonofobia. A aura precede a dor em até 60 minutos, com sintomas visuais (escotomas cintilantes, espectro de fortificação), sensitivos (parestesias em hemiface) ou disfásicos totalmente reversíveis. O tratamento abortivo de primeira linha inclui triptanos (sumatriptano 50-100 mg VO); a profilaxia indicada em ≥4 crises/mês envolve betabloqueadores (propranolol 80-240 mg/dia) ou topiramato 50-100 mg/dia."
+  },
+  {
+    "id": "med-003",
+    "specialty": "Cardiologia",
+    "title": "Hipertensão arterial sistêmica",
+    "text": "Hipertensão arterial sistêmica (CID-10 I10) é definida por PA sistólica ≥140 mmHg e/ou diastólica ≥90 mmHg em medidas repetidas em ambiente clínico, ou ≥135/85 mmHg em MAPA diurna. Estratificação de risco cardiovascular orienta o início terapêutico. Primeira linha inclui IECAs (enalapril, captopril), BRAs (losartana), tiazídicos (hidroclorotiazida 25 mg) ou bloqueadores de canal de cálcio di-hidropiridínicos (anlodipino). Meta pressórica: <130/80 mmHg em pacientes de alto risco, conforme diretriz da Sociedade Brasileira de Cardiologia."
+  },
+  {
+    "id": "med-004",
+    "specialty": "Endocrinologia",
+    "title": "Diabetes mellitus tipo 2",
+    "text": "Diabetes mellitus tipo 2 (CID-10 E11) é diagnosticado por glicemia de jejum ≥126 mg/dL, glicemia 2h pós-TOTG ≥200 mg/dL, HbA1c ≥6,5% ou glicemia casual ≥200 mg/dL com sintomas clássicos (poliúria, polidipsia, polifagia, perda ponderal). Metformina 500-2000 mg/dia é a terapia farmacológica inicial em monoterapia. Em pacientes com DCV estabelecida ou DRC, recomenda-se associação de iSGLT2 (empagliflozina, dapagliflozina) ou agonistas de GLP-1 (semaglutida, liraglutida). Meta de HbA1c: <7% para a maioria dos adultos não gestantes."
+  },
+  {
+    "id": "med-005",
+    "specialty": "Pneumologia",
+    "title": "Asma brônquica",
+    "text": "Asma (CID-10 J45) é doença inflamatória crônica das vias aéreas caracterizada por broncoconstrição reversível, hiper-responsividade brônquica e episódios recorrentes de sibilância, dispneia, opressão torácica e tosse, particularmente noturna ou matinal. Espirometria com VEF1/CVF reduzido e prova broncodilatadora positiva (aumento ≥12% e 200 mL no VEF1) confirma o diagnóstico. Tratamento de controle baseia-se em corticoide inalatório (CI) em associação a LABA (formoterol+budesonida); SABA (salbutamol) reservado para alívio sintomático conforme estratégia GINA."
+  },
+  {
+    "id": "med-006",
+    "specialty": "Pneumologia",
+    "title": "Doença pulmonar obstrutiva crônica",
+    "text": "DPOC (CID-10 J44) é caracterizada por limitação persistente ao fluxo aéreo, geralmente progressiva, associada a resposta inflamatória anormal a partículas ou gases nocivos, sobretudo tabagismo. Diagnóstico requer espirometria pós-broncodilatador com VEF1/CVF <0,70. Manifestações incluem dispneia progressiva aos esforços, tosse crônica produtiva e exacerbações infecciosas. Manejo segue classificação GOLD (A-D): broncodilatadores de longa ação (LAMA tiotrópio, LABA formoterol) isolados ou combinados; CI apenas em fenótipo com eosinofilia ou sobreposição asma-DPOC. Cessação tabágica é a intervenção de maior impacto na sobrevida."
+  },
+  {
+    "id": "med-007",
+    "specialty": "Gastroenterologia",
+    "title": "Doença do refluxo gastroesofágico",
+    "text": "DRGE (CID-10 K21) manifesta-se por pirose retroesternal e regurgitação ácida, podendo cursar com sintomas atípicos (tosse crônica, rouquidão matinal, laringite posterior, dor torácica não cardíaca). Endoscopia digestiva alta é indicada em sinais de alarme (disfagia, odinofagia, perda ponderal, anemia, idade >40 anos com sintomas recentes). IBPs em dose plena por 8 semanas (omeprazol 40 mg/dia, pantoprazol 40 mg/dia) constituem o tratamento de primeira linha, associados a medidas comportamentais: elevação da cabeceira, redução de gordura/cafeína/álcool e perda ponderal."
+  },
+  {
+    "id": "med-008",
+    "specialty": "Gastroenterologia",
+    "title": "Gastrite crônica por Helicobacter pylori",
+    "text": "Gastrite crônica associada a H. pylori (CID-10 K29.5) é a forma mais prevalente de gastrite no mundo, com transmissão fecal-oral. Diagnóstico por teste respiratório com ureia marcada, pesquisa de antígeno fecal ou biópsia endoscópica com teste da urease. Indicações de erradicação incluem úlcera péptica, linfoma MALT, dispepsia funcional refratária e parentes de primeiro grau de pacientes com adenocarcinoma gástrico. Esquema de primeira linha no Brasil: claritromicina 500 mg + amoxicilina 1 g + omeprazol 20 mg, todos de 12/12h por 14 dias."
+  },
+  {
+    "id": "med-009",
+    "specialty": "Cardiologia",
+    "title": "Síndrome coronariana aguda",
+    "text": "SCA (CID-10 I20-I22) abrange angina instável, IAM sem supra (IAMSSST) e IAM com supra de ST (IAMCSST). Apresentação típica: dor precordial em aperto, irradiada para mandíbula, ombro ou braço esquerdo, com duração >20 min, associada a sudorese, náuseas e dispneia. ECG de 12 derivações em até 10 minutos da chegada e dosagem seriada de troponina ultra-sensível são fundamentais. IAMCSST exige reperfusão emergencial: angioplastia primária em até 90 min ou trombólise (tenecteplase) se ICP indisponível em 120 min. Terapia adjuvante: AAS 300 mg, segundo antiagregante (ticagrelor/clopidogrel), anticoagulação parenteral e estatina de alta potência."
+  },
+  {
+    "id": "med-010",
+    "specialty": "Cardiologia",
+    "title": "Insuficiência cardíaca com fração de ejeção reduzida",
+    "text": "ICFEr (CID-10 I50) define-se por fração de ejeção do VE ≤40% no ecocardiograma, com sintomas de dispneia aos esforços, ortopneia, dispneia paroxística noturna e edema periférico. BNP/NT-proBNP elevados auxiliam no diagnóstico em contexto de dúvida clínica. Terapia que modifica mortalidade ('quatro pilares'): IECA/BRA ou sacubitril-valsartana, betabloqueador (carvedilol, bisoprolol, succinato de metoprolol), antagonista de receptor mineralocorticoide (espironolactona, eplerenona) e iSGLT2 (dapagliflozina, empagliflozina). Diuréticos de alça (furosemida) tratam congestão sintomática mas não alteram desfecho."
+  },
+  {
+    "id": "med-011",
+    "specialty": "Neurologia",
+    "title": "Acidente vascular cerebral isquêmico",
+    "text": "AVC isquêmico (CID-10 I63) é a forma mais comum de AVC (~85%), causado por oclusão arterial aterotrombótica, cardioembólica ou lacunar. Apresentação súbita com déficit neurológico focal: hemiparesia, hemiparestesia, afasia, disartria, hemianopsia ou ataxia. Escala NIHSS quantifica gravidade. Janela terapêutica para trombólise endovenosa com alteplase: até 4,5 horas do ictus. Trombectomia mecânica indicada em oclusões de grandes vasos até 24 horas em pacientes selecionados por imagem. Investigação etiológica posterior inclui Doppler de carótidas, ecocardiograma e holter para fibrilação atrial paroxística."
+  },
+  {
+    "id": "med-012",
+    "specialty": "Dermatologia",
+    "title": "Dermatite atópica",
+    "text": "Dermatite atópica (CID-10 L20) é dermatose inflamatória crônica, recidivante, com base genética (mutações na filagrina) e relação com a marcha atópica (asma, rinite alérgica). Lesões eczematosas pruriginosas com distribuição etária característica: face e extensores em lactentes, fossas antecubital e poplítea em crianças maiores e adultos. Critérios de Hanifin-Rajka norteiam o diagnóstico. Manejo: hidratação intensiva com emolientes ≥2x/dia, corticoides tópicos de baixa-média potência (hidrocortisona, mometasona) em surtos, inibidores de calcineurina (tacrolimus, pimecrolimus) em áreas sensíveis. Casos refratários: dupilumabe (anti-IL-4Rα)."
+  },
+  {
+    "id": "med-013",
+    "specialty": "Infectologia",
+    "title": "Pneumonia adquirida na comunidade",
+    "text": "PAC (CID-10 J18) cursa com febre, tosse produtiva, dispneia e dor pleurítica. Achados ao exame: estertores crepitantes, frêmito tóraco-vocal aumentado e macicez à percussão. Diagnóstico confirmado por consolidação radiológica em paciente com sintomatologia compatível. Estratificação de gravidade por CURB-65 ou PSI define local de tratamento. Empírico ambulatorial em hígidos: amoxicilina 1 g 8/8h por 7 dias OU macrolídeo (azitromicina 500 mg/dia por 5 dias). Hospitalizados: betalactâmico (ceftriaxona) + macrolídeo, ou fluoroquinolona respiratória (levofloxacino). Vacinação pneumocócica e influenza são medidas preventivas críticas."
+  },
+  {
+    "id": "med-014",
+    "specialty": "Nefrologia",
+    "title": "Doença renal crônica",
+    "text": "DRC (CID-10 N18) é definida por anormalidades estruturais ou funcionais renais por ≥3 meses, com TFG estimada <60 mL/min/1,73m² ou marcadores de lesão renal (albuminúria, sedimento urinário anormal). Estadiamento KDIGO em G1-G5 conforme TFG e A1-A3 conforme albuminúria. Manejo inclui controle pressórico rigoroso com IECA/BRA (proteinúria), restrição proteica moderada, controle glicêmico em diabéticos, manejo de distúrbios minerais e ósseos (hiperfosfatemia, hiperparatireoidismo secundário), correção de anemia (eritropoetina, ferro) e preparo para terapia renal substitutiva quando TFG <15-20 mL/min/1,73m²."
+  },
+  {
+    "id": "med-015",
+    "specialty": "Endocrinologia",
+    "title": "Hipotireoidismo primário",
+    "text": "Hipotireoidismo primário (CID-10 E03) caracteriza-se por TSH elevado e T4 livre reduzido, mais comumente por tireoidite de Hashimoto (anti-TPO positivo). Sintomatologia insidiosa: fadiga, intolerância ao frio, ganho ponderal, constipação, pele seca, bradicardia, bradilalia, mixedema e reflexos profundos hipoativos. Reposição com levotiroxina sódica em dose plena (1,6 mcg/kg/dia em adultos hígidos) ou início escalonado (25-50 mcg/dia) em idosos e coronariopatas. Reavaliação de TSH em 6-8 semanas após ajuste. Meta de TSH: 0,5-2,5 mUI/L em adultos jovens; até 4-5 mUI/L em idosos."
+  },
+  {
+    "id": "med-016",
+    "specialty": "Endocrinologia",
+    "title": "Hipertireoidismo - Doença de Graves",
+    "text": "Doença de Graves (CID-10 E05.0) é a causa mais comum de hipertireoidismo em adultos jovens, mediada por anticorpos estimuladores do receptor de TSH (TRAb). Manifestações: perda ponderal com apetite preservado, tremor fino, taquicardia, palpitações, intolerância ao calor, sudorese, labilidade emocional, bócio difuso, oftalmopatia infiltrativa (exoftalmia, retração palpebral) e dermopatia (mixedema pré-tibial). Tratamento inclui tionamidas (metimazol 10-40 mg/dia, propiltiouracila no 1º trimestre gestacional), iodo radioativo (I-131) ou tireoidectomia. Betabloqueadores (propranolol) controlam sintomas adrenérgicos."
+  },
+  {
+    "id": "med-017",
+    "specialty": "Ortopedia",
+    "title": "Lombalgia mecânica aguda",
+    "text": "Lombalgia mecânica (CID-10 M54.5) é causa frequente de procura ambulatorial, predominantemente autolimitada. Anamnese deve excluir red flags: trauma significativo, déficit neurológico progressivo, síndrome da cauda equina (anestesia em sela, retenção urinária), febre, perda ponderal inexplicada, história de neoplasia. Em ausência destas, imagem inicial não é indicada nas primeiras 4-6 semanas. Manejo inicial: manutenção da atividade conforme tolerância, analgésicos simples (paracetamol, dipirona), AINEs em curto prazo (ibuprofeno, naproxeno), relaxantes musculares se contratura. Fisioterapia indicada em sintomas persistentes."
+  },
+  {
+    "id": "med-018",
+    "specialty": "Otorrinolaringologia",
+    "title": "Otite média aguda",
+    "text": "OMA (CID-10 H66) é infecção bacteriana ou viral da orelha média, frequente em crianças <5 anos por imaturidade da tuba auditiva. Tríade clássica: otalgia, febre e hipoacusia condutiva. Otoscopia demonstra membrana timpânica hiperemiada, abaulada, com perda dos referenciais anatômicos, eventualmente com otorreia. Agentes mais comuns: Streptococcus pneumoniae, Haemophilus influenzae não tipável e Moraxella catarrhalis. Antibiótico de primeira linha: amoxicilina 50 mg/kg/dia por 10 dias; alternativa com amoxicilina-clavulanato em falha terapêutica ou risco de resistência. Analgesia adequada é parte essencial do manejo."
+  },
+  {
+    "id": "med-019",
+    "specialty": "Otorrinolaringologia",
+    "title": "Rinossinusite bacteriana aguda",
+    "text": "Rinossinusite bacteriana aguda (CID-10 J01) é suspeitada quando sintomas de rinossinusite viral persistem >10 dias sem melhora ou pioram após melhora inicial ('dupla piora'). Manifestações: obstrução nasal, rinorreia purulenta, dor/pressão facial, hiposmia, cefaleia, febre. Exame demonstra hiperemia de mucosa, secreção mucopurulenta em meato médio. Imagem (TC) reservada para complicações ou refratariedade. Tratamento: amoxicilina 500 mg 8/8h ou amoxicilina-clavulanato 875/125 mg 12/12h por 7-10 dias. Sintomáticos: lavagem nasal com solução salina, corticoides intranasais (mometasona, fluticasona), analgésicos."
+  },
+  {
+    "id": "med-020",
+    "specialty": "Oftalmologia",
+    "title": "Conjuntivite viral",
+    "text": "Conjuntivite viral (CID-10 B30) é altamente contagiosa, frequentemente por adenovírus, com transmissão por contato direto e fômites. Quadro: hiperemia conjuntival, lacrimejamento, sensação de corpo estranho, secreção aquosa, fotofobia leve, linfadenopatia pré-auricular palpável. Bilateralização em 1-2 dias é comum. Diagnóstico diferencial fundamental com conjuntivite bacteriana (secreção purulenta abundante) e alérgica (prurido intenso, papilas tarsais). Tratamento de suporte: compressas frias, lubrificantes oculares, higiene rigorosa das mãos. Antibióticos tópicos não estão indicados. Encaminhar a oftalmologista se redução de acuidade visual ou dor importante."
+  },
+  {
+    "id": "med-021",
+    "specialty": "Hematologia",
+    "title": "Anemia ferropriva",
+    "text": "Anemia ferropriva (CID-10 D50) é a deficiência nutricional mais prevalente no mundo. Hemograma demonstra microcitose (VCM <80 fL) e hipocromia (HCM <27 pg), com RDW aumentado. Confirmação laboratorial por ferritina sérica reduzida (<30 ng/mL), saturação de transferrina baixa e ferro sérico diminuído. Investigação etiológica obrigatória conforme contexto: perdas gastrointestinais (homens, mulheres pós-menopausa), perdas menstruais excessivas, má absorção (doença celíaca), aporte inadequado. Reposição: sulfato ferroso 40-60 mg de ferro elementar 1-2x/dia, em jejum, com vitamina C para potencializar absorção. Reavaliação em 4 semanas (reticulocitose), continuar por 3-6 meses após normalização."
+  },
+  {
+    "id": "med-022",
+    "specialty": "Psiquiatria",
+    "title": "Transtorno depressivo maior",
+    "text": "Transtorno depressivo maior (CID-10 F32/F33) caracteriza-se por humor deprimido e/ou anedonia, somados a ≥4 dos seguintes por ≥2 semanas: alterações de peso/apetite, insônia ou hipersonia, agitação/retardo psicomotor, fadiga, sentimentos de inutilidade ou culpa excessiva, dificuldade de concentração, ideação suicida. Avaliação de risco de suicídio é obrigatória em todas as consultas. Tratamento farmacológico de primeira linha: ISRS (sertralina 50-200 mg, escitalopram 10-20 mg, fluoxetina 20-60 mg) com latência terapêutica de 2-4 semanas. Psicoterapia cognitivo-comportamental tem eficácia equivalente em depressão leve-moderada. Manter tratamento por pelo menos 6-12 meses após remissão."
+  }
+]
