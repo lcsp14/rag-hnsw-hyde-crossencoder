@@ -1,0 +1,2 @@
+# Dependencies will be added as features land.
+python-dotenv>=1.0.0
