@@ -1,2 +1,11 @@
-# Dependencies will be added as features land.
+# Core ML / NLP
+sentence-transformers>=2.7.0,<4.0.0
+transformers>=4.40.0,<5.0.0
+torch>=2.1.0
+numpy>=1.26.0,<2.1.0
+
+# Config / env
 python-dotenv>=1.0.0
+
+# Dev / tests
+pytest>=8.0.0
